@@ -14,61 +14,6 @@ permalink: /research/
 - [Input, Injected-Intelligence, Output Framework](/input-injected-intelligence-output-framework)
 - [Sustainable Human Participation Framework](/framework/sustainable-human-participation)
 
-## Benchmarks
-- [ARC-AGI-2](https://arcprize.org/leaderboard)
-- [LLM Keaderboard](https://llmbase.ai/leaderboard/newest/)
-
-## Channels
-- [Peter McCormack](https://www.youtube.com/@PeterMcCormackShow) <span style="color:#888888;font-size:0.68rem;">[IoMF:3]</span>
-- [Nate B Jones](https://www.youtube.com/@NateBJones) <span style="color:#888888;font-size:0.68rem;">[IoMF:1]</span>
-- [Alex Wissner-Gross](https://x.com/alexwg) <span style="color:#888888;font-size:0.68rem;">[IoMF:3]</span>
-- [David Shapiro](https://www.youtube.com/@DaveShap) <span style="color:#888888;font-size:0.68rem;">[IoMF:3]</span>
-- [Dylan Curious](https://www.youtube.com/@dylan_curious) <span style="color:#888888;font-size:0.68rem;">[IoMF:2]</span>
-- [Wes Roth](https://www.youtube.com/@WesRoth) <span style="color:#888888;font-size:0.68rem;">[IoMF:2]</span>
-- [Peter D & Co.](https://YouTube.com/@peterdiamandis) <span style="color:#888888;font-size:0.68rem;">[IoMF:2]</span>
-- [Tom Bilyeu](https://YouTube.com/@TomBilyeu) <span style="color:#888888;font-size:0.68rem;">[IoMF:3]</span>
-- [Google DeepMind](https://www.youtube.com/@googledeepmind) <span style="color:#888888;font-size:0.68rem;">[IoMF:2]</span>
-
-## Topics
-- [From generating answers to making decisions ](/research/decision-ai-from-generation-to-action)
-- [Astrology as a Simulation Interface](/topic/astrology/as-simulation-interface)
-- [From Value to Signal - Uranus in Gemini and the Rise of Intelligent Networks](/topic/astrology/from-value-to-signal)
-- [IP in the Age of Abundant Intelligence](/research/ip-in-the-age-of-abundant-intelligence)
-- [IP in the Age of Abundant Intelligence](/research/ip-in-the-age-of-abundant-intelligence)
-- [Convergence from Emergence](/research/convergence-from-emergence)
-- [Why AI collapses the optimal organisation size to eight humans](/research/the-rule-of-eight-org)
-- [Why AI forces organisations to shrink to eight humans to remain secure](/research/the-rule-of-eight-security-thesis)
-- [Internal AI as an Insider Threat Multiplier](/research/internal-threats-in-the-ai-era)
-- [Misaligned Intent](/research/misaligned-intent)
-- [Securing the AI Era](/research/securing-the-ai-era)
-- [AI Full-Stack Security and Verifiable Compute](/research/ai-full-stack-security-verifiable-compute)
-- [Sustainable Human Participation](/research/sustainable-human-participation)
-- [The Rising Tank](/research/the-rising-tank)
-- [It’s all so quiet — the busy-ness has gone.](https://www.selfdriven.business)
-- [The Quiet Life Initiative](https://www.selfdriven.business/initiatives/the-quiet-life) - Helping People Self-Actuate Beyond “Work Busyness”
-- [Increasing Human Degrees of Freedom in the Age of Artificial Intelligence](/research/increasing-human-degrees-of-freedom)
-- [Societal Collapse in the Age of Deflationary Technology](/research/societal-collapse-deflationary-technology)
-- [System Leverage](/research/system-leverage)
-- [The PRD is Dead](/research/the-prd-is-dead)
-- [Constructive Preparation](/research/constructive-preparation)
-- [How Can Generative AI Support Communities to Self-Actuate?](/research/ai-support-communities)
-- [Emerging importance of Games](/games)
-- [Practitioner-In-The-Loop (PITL)](/research/practitioner-in-the-loop/)
-- [Governance Frameworks](/research/governance/) - inc. Sovereign State Plans etc
-- [No More Versions](/research/no-more-versions/) - The Impact of Models with Adaptive/Nested Learning
-- [Societal Metamorphosis](/research/metamorphosis/) - Do the rules for the Caterpillar apply to the Butterfly?
-- [Societal Useful Tasks](/research/useful-tasks) - Can inorganic intelligence do useful work? (GDPVal)
-- [Friction](/research/friction) - Epistemological Friction in the Age of Generative Abundance.
-- [Sovereignity](/research/sovereignity)
-- [Who Is I](/research/who-is-i)
-- [Agents vs Orchestration](/research/agents-vs-orchestration)
-- [Pixels to Proofs](/research/pixels-to-proofs)
-- [The Present as Unspent State](/research/present-as-unspent-state)
-- [The Transition](/research/transition) - The Transformation of Society in the Age of Post-Scarce Resources
-- [Systematic Agentic Pressure](/research/systematic-agentic-pressure)
-- [Music & Generative Interfaces](/research/music-and-generative-interfaces)
-- [More Topics/Thoughts](/thoughts/)
-
 ## Reading (Books)
 - [Solve Everything](https://solveeverything.org)
 - [Jeff Booth, The Price of Everything](https://www.jeffreybooth.com) - Why Deflation is Key to an Abundant Future
@@ -114,6 +59,58 @@ permalink: /research/
 - [UN Gen-Sec Briefing on Digital Platforms / AI (June 2023)](https://www.youtube.com/watch?v=ktFF2dSH3oU) <span style="color:#888888;font-size:0.68rem;">[IoMF:2]</span>
 - ["Her" Movie](https://www.imdb.com/title/tt1798709/) <span style="color:#888888;font-size:0.68rem;">[IoMF:2]</span>
 - [Our inability to understand the exponential function ... by Prof Albert Bartlett](https://youtu.be/1bvwOrGn1Zs?si=gYSMhf01vw0fBIM0) <span style="color:#888888;font-size:0.68rem;">[IoMF:2]</span>
+
+## Benchmarks
+- [ARC-AGI-2](https://arcprize.org/leaderboard)
+- [LLM Leaderboard](https://llmbase.ai/leaderboard/newest/)
+
+## Channels
+- [Peter McCormack](https://www.youtube.com/@PeterMcCormackShow) <span style="color:#888888;font-size:0.68rem;">[IoMF:3]</span>
+- [Alex Wissner-Gross](https://x.com/alexwg) <span style="color:#888888;font-size:0.68rem;">[IoMF:3]</span>
+- [David Shapiro](https://www.youtube.com/@DaveShap) <span style="color:#888888;font-size:0.68rem;">[IoMF:3]</span>
+- [Peter D & Co.](https://YouTube.com/@peterdiamandis) <span style="color:#888888;font-size:0.68rem;">[IoMF:2]</span>
+- [Tom Bilyeu](https://YouTube.com/@TomBilyeu) <span style="color:#888888;font-size:0.68rem;">[IoMF:3]</span>
+- [Google DeepMind](https://www.youtube.com/@googledeepmind) <span style="color:#888888;font-size:0.68rem;">[IoMF:2]</span>
+
+## Topics
+- [From generating answers to making decisions ](/research/decision-ai-from-generation-to-action)
+- [Astrology as a Simulation Interface](/topic/astrology/as-simulation-interface)
+- [From Value to Signal - Uranus in Gemini and the Rise of Intelligent Networks](/topic/astrology/from-value-to-signal)
+- [IP in the Age of Abundant Intelligence](/research/ip-in-the-age-of-abundant-intelligence)
+- [IP in the Age of Abundant Intelligence](/research/ip-in-the-age-of-abundant-intelligence)
+- [Convergence from Emergence](/research/convergence-from-emergence)
+- [Why AI collapses the optimal organisation size to eight humans](/research/the-rule-of-eight-org)
+- [Why AI forces organisations to shrink to eight humans to remain secure](/research/the-rule-of-eight-security-thesis)
+- [Internal AI as an Insider Threat Multiplier](/research/internal-threats-in-the-ai-era)
+- [Misaligned Intent](/research/misaligned-intent)
+- [Securing the AI Era](/research/securing-the-ai-era)
+- [AI Full-Stack Security and Verifiable Compute](/research/ai-full-stack-security-verifiable-compute)
+- [Sustainable Human Participation](/research/sustainable-human-participation)
+- [The Rising Tank](/research/the-rising-tank)
+- [It’s all so quiet — the busy-ness has gone.](https://www.selfdriven.business)
+- [The Quiet Life Initiative](https://www.selfdriven.business/initiatives/the-quiet-life) - Helping People Self-Actuate Beyond “Work Busyness”
+- [Increasing Human Degrees of Freedom in the Age of Artificial Intelligence](/research/increasing-human-degrees-of-freedom)
+- [Societal Collapse in the Age of Deflationary Technology](/research/societal-collapse-deflationary-technology)
+- [System Leverage](/research/system-leverage)
+- [The PRD is Dead](/research/the-prd-is-dead)
+- [Constructive Preparation](/research/constructive-preparation)
+- [How Can Generative AI Support Communities to Self-Actuate?](/research/ai-support-communities)
+- [Emerging importance of Games](/games)
+- [Practitioner-In-The-Loop (PITL)](/research/practitioner-in-the-loop/)
+- [Governance Frameworks](/research/governance/) - inc. Sovereign State Plans etc
+- [No More Versions](/research/no-more-versions/) - The Impact of Models with Adaptive/Nested Learning
+- [Societal Metamorphosis](/research/metamorphosis/) - Do the rules for the Caterpillar apply to the Butterfly?
+- [Societal Useful Tasks](/research/useful-tasks) - Can inorganic intelligence do useful work? (GDPVal)
+- [Friction](/research/friction) - Epistemological Friction in the Age of Generative Abundance.
+- [Sovereignity](/research/sovereignity)
+- [Who Is I](/research/who-is-i)
+- [Agents vs Orchestration](/research/agents-vs-orchestration)
+- [Pixels to Proofs](/research/pixels-to-proofs)
+- [The Present as Unspent State](/research/present-as-unspent-state)
+- [The Transition](/research/transition) - The Transformation of Society in the Age of Post-Scarce Resources
+- [Systematic Agentic Pressure](/research/systematic-agentic-pressure)
+- [Music & Generative Interfaces](/research/music-and-generative-interfaces)
+- [More Topics/Thoughts](/thoughts/)
 
 ## Other
 - [Use-Cases-Tests](https://github.com/selfdriven-foundation/selfdriven-ai/tree/main/research/use-case-tests)
