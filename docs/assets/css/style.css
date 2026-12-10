@@ -483,3 +483,116 @@ h1 em,h2 em{font-style:normal;color:var(--orange)}
 .link-row strong code{vertical-align:2px}
 .section-heading .scope-tag{margin-bottom:12px}
 .hero-copy .crumb{margin-bottom:22px}
+
+/* Attention explainer (/tech/attention-is-all-you-need) */
+
+/* Hero panel: one query attending to every key */
+.att-line{fill:none;stroke:#ffffff;stroke-linecap:round}
+.att-hot{fill:none;stroke:var(--orange-on-dark);stroke-linecap:round}
+.att-glow{fill:none;stroke:var(--orange);opacity:.22;stroke-linecap:round}
+.att-tok{fill:#ffffff;font-family:var(--font-mono);font-size:14px}
+.att-tok.dim{opacity:.36}
+.att-tok.hot{fill:var(--orange-on-dark);font-weight:700}
+.att-tok.qtxt{fill:#201922;font-weight:700}
+.att-q{fill:var(--orange)}
+.att-w{fill:#ffffff;opacity:.5;font-family:var(--font-mono);font-size:12px}
+.att-w.hot{fill:var(--orange-on-dark);opacity:1;font-weight:700}
+.att-head{fill:#ffffff;opacity:.55;font-family:var(--font-body);font-size:12px;letter-spacing:.14em}
+
+/* Interactive demo */
+.attn-demo{border:1px solid var(--line);border-radius:10px;padding:30px;background:var(--paper)}
+.attn-controls{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 24px}
+.attn-heads{display:flex;flex-wrap:wrap;gap:8px}
+.attn-chip{font:500 14px/1.2 var(--font-body);min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s,color .2s}
+.attn-chip:hover{border-color:var(--orange)}
+.attn-chip[aria-pressed="true"]{background:var(--button-bg);color:var(--button-fg);border-color:var(--button-bg)}
+.attn-chip:focus-visible,.attn-tok:focus-visible,.attn-matrix .rowh:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.attn-mask{position:relative;display:inline-flex;align-items:center;gap:10px;min-height:44px;font-size:14px;font-weight:600;cursor:pointer}
+.attn-mask input{position:absolute;opacity:0;width:1px;height:1px}
+.attn-switch{position:relative;flex:none;width:40px;height:22px;border-radius:11px;background:var(--line);transition:background .2s}
+.attn-switch::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#ffffff;box-shadow:0 1px 2px rgba(0,0,0,.3);transition:transform .2s}
+.attn-mask input:checked+.attn-switch{background:var(--orange)}
+.attn-mask input:checked+.attn-switch::after{transform:translateX(18px)}
+.attn-mask input:focus-visible+.attn-switch{outline:3px solid var(--orange);outline-offset:2px}
+.attn-headnote{color:var(--muted);font-size:15px;margin:14px 0 20px}
+.attn-sentence{display:flex;flex-wrap:wrap;gap:6px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 0 28px}
+.attn-tok{position:relative;overflow:hidden;font:600 clamp(1.05rem,2vw,1.45rem)/1 var(--font-display);letter-spacing:-.02em;min-height:44px;padding:0 12px;border:1px solid transparent;border-radius:6px;background:transparent;color:var(--ink);cursor:pointer}
+.attn-tok i{position:absolute;inset:0;background:var(--orange);opacity:var(--a);transition:opacity .25s}
+.attn-tok span{position:relative}
+.attn-tok:hover{border-color:var(--line)}
+.attn-tok.on{background:var(--button-bg);color:var(--button-fg)}
+.attn-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:44px;align-items:start}
+.attn-fig{margin:0}
+.attn-matrix{display:grid;grid-template-columns:auto repeat(10,minmax(0,1fr));gap:3px;max-width:540px}
+.attn-matrix .corner{display:block}
+.attn-matrix .col{writing-mode:vertical-rl;transform:rotate(180deg);font:12px var(--font-mono);color:var(--muted);padding:0 0 6px;justify-self:center;align-self:end;white-space:nowrap}
+.attn-matrix .rowh{font:12px var(--font-mono);color:var(--muted);text-align:right;background:none;border:0;padding:0 8px 0 0;cursor:pointer}
+.attn-matrix .rowh:hover{color:var(--ink)}
+.attn-matrix .rowh.on{color:var(--orange);font-weight:700}
+.attn-matrix .cell{position:relative;display:block;aspect-ratio:1;border-radius:3px;background:var(--surface);overflow:hidden;cursor:pointer}
+.attn-matrix .cell i{position:absolute;inset:0;background:var(--orange);opacity:var(--a);transition:opacity .25s}
+.attn-matrix .cell.sel{outline:1.5px solid var(--ink);outline-offset:-1.5px}
+.attn-matrix .cell.off{background:repeating-linear-gradient(45deg,var(--line) 0 2px,transparent 2px 6px);cursor:default}
+.attn-fig figcaption{font-size:13px;color:var(--muted);margin:14px 0 0;max-width:540px}
+.attn-readout{font-family:var(--font-display);font-size:1.3rem;letter-spacing:-.02em;line-height:1.35;margin:0 0 18px;min-height:3.5em}
+.attn-readout b{font-weight:600;color:var(--orange)}
+.attn-bars{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.attn-bars li{display:grid;grid-template-columns:96px minmax(0,1fr) 60px;gap:12px;align-items:center;min-height:34px;border-bottom:1px solid var(--line)}
+.attn-bars .t{font-family:var(--font-mono);font-size:13px;white-space:nowrap}
+.attn-bars li.self .t::after{content:" · self";color:var(--muted)}
+.attn-bars li.top .t{color:var(--orange);font-weight:700}
+.attn-bars .track{height:10px;background:var(--surface);border-radius:5px;overflow:hidden}
+.attn-bars .fill{display:block;height:100%;background:var(--orange);border-radius:5px;transition:width .25s}
+.attn-bars .v{text-align:right;font-family:var(--font-mono);font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.attn-bars li.off{color:var(--muted)}
+.attn-note{font-size:13px;color:var(--muted);margin:26px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+
+/* The equation */
+:root{--q:var(--chart-1);--k:var(--chart-2);--v:var(--chart-3)}
+.eq-wrap{overflow-x:auto;padding:30px 0 40px;border-top:1px solid var(--line)}
+.eq{display:flex;align-items:center;justify-content:center;gap:.06em;font-family:var(--font-display);font-size:clamp(1.3rem,3.3vw,2.6rem);letter-spacing:-.02em;white-space:nowrap;width:max-content;min-width:100%}
+.eq i{font-style:normal;font-weight:600}
+.eq .q,.scope-num.q{color:var(--q)}
+.eq .k,.scope-num.k{color:var(--k)}
+.eq .v,.scope-num.v{color:var(--v)}
+.eq-fn{font-weight:500}
+.eq-p{font-size:1.7em;font-weight:300;line-height:1}
+.eq sup,.eq sub{font-size:.55em}
+.frac{display:inline-flex;flex-direction:column;align-items:center;font-size:.85em;line-height:1.15}
+.frac .num{padding:0 .25em .1em;border-bottom:2px solid currentColor}
+.frac .den{display:inline-flex;align-items:flex-start;padding-top:.12em}
+.frac .rt{font-weight:400}
+.frac .rad{border-top:2px solid currentColor;padding:0 .12em;margin-top:.1em}
+.scope-list .scope-num sup,.scope-list .scope-num sub{font-size:.75em}
+
+/* Complexity table */
+.cmp-wrap{overflow-x:auto}
+.cmp{width:100%;border-collapse:collapse;font-size:15px}
+.cmp th,.cmp td{padding:13px 14px 13px 0;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+.cmp thead th{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border-bottom-color:var(--ink)}
+.cmp td{font-family:var(--font-mono);font-size:14px}
+.cmp tbody th{font-family:var(--font-display);font-weight:600;letter-spacing:-.01em}
+.cmp tr.hot th,.cmp tr.hot td{color:var(--orange)}
+.cmp-note{font-size:14px;color:var(--muted);margin:16px 0 0;max-width:40em}
+
+/* Transformer → VCG */
+.map-list h4 .to{color:var(--orange);font-weight:500}
+.scope-group.accent .scope-head h3 em{font-style:normal;color:var(--orange)}
+.scope-group .callout{margin:0 0 14px}
+.scope-list.fit-list{grid-template-columns:repeat(3,minmax(0,1fr))}
+.fit-list a{color:var(--orange);text-underline-offset:3px}
+
+@media(max-width:1100px){
+	.attn-grid{grid-template-columns:1fr;gap:32px}
+}
+@media(max-width:760px){
+	.attn-demo{padding:22px 16px}
+	.attn-tok{padding:0 9px}
+	.attn-bars li{grid-template-columns:84px minmax(0,1fr) 54px;gap:10px}
+	.scope-list.fit-list{grid-template-columns:1fr}
+	.eq{justify-content:flex-start}
+	.cmp{font-size:14px}
+	.cmp th,.cmp td{padding:11px 10px 11px 0}
+	.cmp thead th{white-space:normal;font-size:11px;letter-spacing:.08em}
+	.cmp td{font-size:13px}
+}
